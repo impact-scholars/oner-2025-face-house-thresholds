@@ -1,0 +1,53 @@
+version: 1
+
+# Converted from Zenodo record 15315813 (https://zenodo.org/records/15315813).
+project:
+  id: isp-oner-2025-face-house-thresholds
+  title: "Investigating Perceptual Thresholds for Faces and Houses Using A General Linear Model Approach"
+  doi: 10.5281/zenodo.15315813
+  date: 2025-04-28
+  authors:
+  - name:
+      given: "B."
+      family: "Oner"
+    affiliations:
+    - "Physics Department, Boğaziçi University, Istanbul, Turkey"
+    # roles: from the CRediT sheet
+  - name:
+      given: "R. A."
+      family: "Damirchi"
+    affiliations:
+    - "Biomedical Engineering, Islamic Azad University Science and Research Branch, Tehran, Iran"
+    # roles: from the CRediT sheet
+  - name:
+      given: "A.M.V."
+      family: "Noughabi"
+    affiliations:
+    - "School of Psychology, University of East London, London, UK"
+    # roles: from the CRediT sheet
+  - name:
+      given: "M. F."
+      family: "Hnazaee"
+    affiliations:
+    - "Centre for Human Neuroimaging, University College London, London, United Kingdom"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Face Recognition"
+  - "Visual Noise"
+  - "General Linear Models (GLMs)"
+  - "Neural Dynamics"
+  github: https://github.com/impact-scholars/oner-2025-face-house-thresholds
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/3VfaU_FzmWw?feature=shared
+  - file: "ISP2025-LittleZebras-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/3VfaU_FzmWw?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
