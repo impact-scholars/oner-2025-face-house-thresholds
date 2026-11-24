@@ -1,41 +1,40 @@
 version: 1
 
-# Converted from Zenodo record 15315813 (https://zenodo.org/records/15315813).
+# Converted from Zenodo record 15315813 (https://zenodo.org/records/15315813): manuscript PDF,
+# figure, contributors sheet and code.
 project:
   id: isp-oner-2025-face-house-thresholds
   title: "Investigating Perceptual Thresholds for Faces and Houses Using A General Linear Model Approach"
   doi: 10.5281/zenodo.15315813
   date: 2025-04-28
   authors:
-  - name:
-      given: "B."
-      family: "Oner"
+  - name: Berilsu Öner
+    orcid: 0009-0005-7717-1056
+    email: berilsuoner13@gmail.com
+    corresponding: true
     affiliations:
-    - "Physics Department, Boğaziçi University, Istanbul, Turkey"
-    # roles: from the CRediT sheet
-  - name:
-      given: "R. A."
-      family: "Damirchi"
+    - Physics Department, Boğaziçi University, Istanbul, Turkey
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Ramesh Azarvand Damirchi
+    orcid: 0009-0001-3951-1815
     affiliations:
-    - "Biomedical Engineering, Islamic Azad University Science and Research Branch, Tehran, Iran"
-    # roles: from the CRediT sheet
-  - name:
-      given: "A.M.V."
-      family: "Noughabi"
+    - Biomedical Engineering, Islamic Azad University Science and Research Branch, Tehran, Iran
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Amir Mohammad Vafaee Noughabi
+    orcid: 0000-0003-1465-7540
     affiliations:
-    - "School of Psychology, University of East London, London, UK"
-    # roles: from the CRediT sheet
-  - name:
-      given: "M. F."
-      family: "Hnazaee"
+    - School of Psychology, University of East London, London, UK
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Resources, Software, Validation, Writing - original draft]
+  - name: Mansoureh Fahimi Hnazaee
+    orcid: 0000-0001-6284-7723
     affiliations:
-    - "Centre for Human Neuroimaging, University College London, London, United Kingdom"
-    # roles: from the CRediT sheet
+    - Centre for Human Neuroimaging, University College London, London, United Kingdom
+    roles: [Conceptualization, Data curation, Formal analysis, Project administration, Resources, Software, Supervision, Validation]
   keywords:
-  - "Face Recognition"
-  - "Visual Noise"
-  - "General Linear Models (GLMs)"
-  - "Neural Dynamics"
+  - Face recognition
+  - Visual noise
+  - General Linear Models (GLMs)
+  - Neural dynamics
   github: https://github.com/impact-scholars/oner-2025-face-house-thresholds
   bibliography:
   - bib.bib
@@ -44,7 +43,7 @@ project:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/3VfaU_FzmWw?feature=shared
-  - file: "ISP2025-LittleZebras-Code.zip"
+  - file: ISP2025-LittleZebras-Code.zip
     title: Code
   options:
     youtube: https://youtu.be/3VfaU_FzmWw?feature=shared
