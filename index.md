@@ -7,6 +7,10 @@ acknowledgements: |
   We gratefully acknowledge the support of the Impact Scholars Program, the Neuromatch Academy, and the Computational Neuroscience Program. We would also like to express our sincere appreciation to our former teaching assistant, Marta Lotka, and former team member, Elizaveta Kozhanova, for their invaluable contributions to this project.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15315813>.
+:::
+
 # Description
 
 The human brain exhibits remarkable specialisation in processing socially and biologically critical stimuli, such as faces, compared to non-salient objects like houses. This prioritisation is facilitated by dedicated neural circuits, with the Fusiform Face Area (FFA) serving a critical role in facial recognition and the Lingual Gyrus ([Figure 1b](#fig-thresholds)) involved in processing objects and scenes [@pitcher2011; @kanwisher1997]. Research has shown that the FFA is particularly adept at processing complex visual stimuli, including faces, even under challenging conditions [@haxby2002social]. This specialisation suggests an evolutionary advantage, as recognising faces carries significant social implications.
